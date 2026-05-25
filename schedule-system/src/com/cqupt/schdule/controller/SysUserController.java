@@ -17,8 +17,8 @@ public class SysUserController extends BaseController {
 
     protected void regist(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
         String username=req.getParameter("username");
-        String usePwd=req.getParameter("usePwd");
-        SysUser sysUser=new SysUser(username,usePwd,null);
+        String userPwd=req.getParameter("userPwd");
+        SysUser sysUser=new SysUser(username,userPwd,null);
         int rows=userService.regist(sysUser);
         System.out.println(rows);
         if(rows>0){
