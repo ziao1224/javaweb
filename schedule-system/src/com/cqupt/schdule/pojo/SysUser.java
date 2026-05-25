@@ -9,7 +9,10 @@ import java.util.Objects;
 @NoArgsConstructor
 @Data
 public class SysUser {
-    private String userPwd;
+
     private String username;
+    private String userPwd;
     private Integer uid;
+
+
 }
