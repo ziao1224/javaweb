@@ -14,4 +14,9 @@ public class SysUserServiceImpl implements SysUserService {
 
         return userDao.addSysUser(sysUser);
     }
+
+    @Override
+    public SysUser findByUsername(String username) {
+        return userDao.findByUsername(username);
+    }
 }
